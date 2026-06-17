@@ -53,10 +53,10 @@ export class LoginComponent {
     this._AuthServiceService.setloginForm(this.loginForm.value).subscribe({
       next:(res)=>{
         console.log(res)
-      if (res.token) {
-          localStorage.setItem('userToken', res.token);
+      if (res.success && res.data?.token) {
+          localStorage.setItem('userToken', res.data.token);
           // كمان ممكن تخزني الاسم لو حبيتي
-          localStorage.setItem('fullName', res.fullName);
+          localStorage.setItem('fullName', res.data.  fullName);
           this._router.navigate(['/home']);
         }
           this.isLoading=false;

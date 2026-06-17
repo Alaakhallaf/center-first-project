@@ -24,6 +24,7 @@ import { CenterBirthComponent } from './components/center-birth/center-birth.com
 import { CenterGoalsComponent } from './components/center-goals/center-goals.component';
 import { WishListComponent } from './components/wish-list/wish-list.component';
 import { ProfileComponent } from './components/profile/profile.component';
+import { StudentProfileComponent } from './components/student-profile/student-profile.component';
 
 export const routes: Routes = [
 
@@ -53,7 +54,7 @@ export const routes: Routes = [
 {        path:'about',component:AboutComponent
 } ,
 
-{        path:'voluntering',component:VolunteringComponent
+{        path:'volunteering',component:VolunteringComponent
 } 
 ,
 {        path:'profile',component:ProfileComponent
@@ -66,6 +67,12 @@ export const routes: Routes = [
 {        path:'workshops',component:WorkshopsComponent
 } 
 ,
+{        path:'jobs',component:JobsComponent 
+}
+,
+{        path:'showStudent',component:StudentProfileComponent
+} ,
+
 {        path:'signout',component:SignoutComponent 
 } 
 ,
